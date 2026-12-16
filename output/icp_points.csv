@@ -1,0 +1,13 @@
+"attribute","level","share_adopters","share_baseline","lift","points"
+"size_band","1,000-2,999",0.4,0.434,0.936,-1
+"size_band","10,000+",0.067,0.087,0.81,-2
+"size_band","3,000-9,999",0.433,0.318,1.295,3
+"size_band","Under 1,000",0.1,0.161,0.691,-4
+"locale","City",0.233,0.149,1.463,4
+"locale","Rural",0.122,0.185,0.722,-3
+"locale","Suburban",0.456,0.412,1.086,1
+"locale","Town",0.189,0.253,0.792,-2
+"math_band","At or above state",0.711,0.563,1.215,2
+"math_band","Below state",0.289,0.437,0.723,-3
+"devices","1:1 devices",0.9,0.776,1.131,1
+"devices","No 1:1",0.1,0.224,0.547,-6
